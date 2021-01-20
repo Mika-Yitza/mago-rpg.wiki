@@ -16,3 +16,7 @@ Variables
 Arrays
 - ordered collections of data of the same type
 - using 'for' we can loop through arrays and access all the stored entries 
+
+Objects
+- variables that store multiple values
+- usually used to define different properties of one single subject
