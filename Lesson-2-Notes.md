@@ -26,8 +26,8 @@ WHILE statements
 - used to run the same code multiple times until a certain condition is false
 - syntax:
            while(condition){
-               code
-               update variables
+               code;
+               update variables;
            }
 - when the condition is true, the code will run and the variables used in the condition will be updated
 - if the condition is still true after the variables are updated, the code will run again and the variables will be updated once more
