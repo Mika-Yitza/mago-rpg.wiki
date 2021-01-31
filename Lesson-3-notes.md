@@ -15,6 +15,6 @@ Using functions
 - the function will then performed the defined actions, calculating the sum of the numbers and then returning it
 - if necessary, the value returned by the function can saved as a new variables: 
 
-const mySum1 = myFunction(4, 5)
-const mySum2 = myFunction(3, 9)
+const mySum1 = myFunction(4, 5);
+const mySum2 = myFunction(3, 9);
 - resulting for the variable mySum1 to be initialised as 9 and mySum2 as 12 
