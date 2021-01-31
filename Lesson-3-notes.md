@@ -13,7 +13,7 @@ Using functions
 - when calling a function with parameters, the number of values used is the same as the number of parameters used when defining the function: myFunction(4, 5)
 - in this example, we would call the function defined above, and the parameters will take the values we used (a=4, b=5)
 - the function will then performed the defined actions, calculating the sum of the numbers and then returning it
-- if necessary, the value returned by the function can saved as a new variables: 
+- if necessary, the value returned by the function can saved as new variables: 
 
 const mySum1 = myFunction(4, 5);
 const mySum2 = myFunction(3, 9);
