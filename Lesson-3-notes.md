@@ -1,3 +1,9 @@
+Variable types: int
+- when we want to use variables for mathematical calculations, we need to make sure that their type is int (integer)
+- if we want to use a numerical value displayed as string (text), we will have to change the variable type
+- example: const a = '42'; const b = parseInt(a);
+- in the above example the variable 'b' can be used in mathematical calculations (sums, divisions, etc)
+
 Functions
 - a block of code that can be used anytime during the runtime
 - optionally, the function can use parameters, that will let us generate different outcomes when using the same function
